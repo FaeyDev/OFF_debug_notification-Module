@@ -1,0 +1,10 @@
+# This file will be read by resetprop
+# Example: Change dpi
+# ro.sf.lcd_density=320
+
+persist.adb.notify=0
+persist.storage.notify=0
+persist.sdcard.notify=0
+persist.ext.storage.notify=0
+persist.external.storage.notify=0
+
